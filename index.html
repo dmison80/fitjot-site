@@ -1,19 +1,51 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FitJot: workout notes for Android</title>
-<style>
-:root{color-scheme:light dark;--bg:#f5f4f8;--card:#fff;--on:#1b1a21;--muted:#67657a;--acc:#5b45d6}
-@media(prefers-color-scheme:dark){:root{--bg:#131318;--card:#1d1d24;--on:#f2f1f6;--muted:#a3a1b0;--acc:#a99bff}}
-body{margin:0;background:var(--bg);color:var(--on);font:16px/1.6 system-ui,Roboto,"Segoe UI",sans-serif}
-main{max-width:720px;margin:0 auto;padding:24px 18px 48px}
-.card{background:var(--card);border-radius:18px;padding:18px 22px;margin:14px 0}
-h1{font-size:28px;margin:8px 0}h2{font-size:19px;margin:22px 0 4px}p,li{color:var(--muted)}a{color:var(--acc)}
-nav a{margin-right:16px}
-</style></head><body><main>
-<nav><a href="index.html">FitJot</a><a href="privacy.html">Privacy policy</a></nav>
-<h1>FitJot</h1>
-<div class="card"><p>FitJot is a simple, fast workout notebook for Android. Log your sets, track your progress with records and graphs, and see which muscles you train on a body map.</p>
-<ul><li>Your workouts are stored only on your phone.</li><li>No account, no ads, no tracking.</li><li>Works offline, in English, French and Russian.</li><li>Optional backup to your own Google Drive.</li></ul></div>
-<div class="card"><h2>Privacy</h2><p>Read the <a href="privacy.html">privacy policy</a>.</p>
-<h2>Contact</h2><p><a href="mailto:fitjot.app@gmail.com">fitjot.app@gmail.com</a></p></div>
-</main></body></html>
+<title>FitJot: workout notes for Android</title><meta name="description" content="FitJot is a fast, offline workout log for Android. Log sets, track progress and see which muscles you train. Your data stays on your phone.">
+<meta name="theme-color" content="#5b45d6"><link rel="icon" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="site"><div class="wrap"><a class="brand" href="index.html"><img src="logo.png" alt="" width="40" height="40">FitJot</a>
+<nav aria-label="Main"><a href="index.html#features">Features</a><a href="index.html#data">Your data</a><a href="privacy.html">Privacy policy</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap"><div>
+<h1>Workout notes that stay on your phone.</h1>
+<p class="lead">FitJot is a fast workout log for Android. Write down your sets in seconds, watch your records climb, and see which muscles you actually train.</p>
+<div class="actions"><a class="btn primary" href="privacy.html">Read the privacy policy</a><a class="btn quiet" href="mailto:fitjot.app@gmail.com">Contact us</a></div>
+<p class="note">FitJot is in early access and shared with a small group of testers. There is no account to create and nothing to sign up for.</p></div>
+<div class="stage"><div class="phone" role="img" aria-label="FitJot workout screen: two exercises with sets logged and ticked">
+<div class="ph-top">Workout</div><div class="ph-date"><span>&lsaquo;</span>Monday, 15 December<span>&rsaquo;</span></div>
+<div class="ph-card"><div class="ph-ex"><i></i>Barbell Squat</div>
+<div class="ph-set"><b>1</b><span>60 kg &times; 8</span><div class="tick on"></div></div>
+<div class="ph-set"><b>2</b><span>80 kg &times; 6</span><div class="tick on"></div></div>
+<div class="ph-set"><b>3</b><span>100 kg &times; 5 <em class="rec">Record</em></span><div class="tick on"></div></div>
+<div class="ph-set"><b>4</b><span>100 kg &times; 5</span><div class="tick"></div></div></div>
+<div class="ph-card"><div class="ph-ex b"><i></i>Lat Pulldown</div>
+<div class="ph-set"><b>1</b><span>55 kg &times; 10</span><div class="tick"></div></div>
+<div class="ph-set"><b>2</b><span>55 kg &times; 10</span><div class="tick"></div></div></div>
+<div class="ph-add">Add exercise</div>
+<div class="ph-nav"><div class="on">Workout</div><div>Calendar</div><div>Exercises</div><div>Settings</div></div></div></div></div></section>
+
+<section class="block" id="features"><div class="wrap split"><div><h2>Made for the gym floor</h2><p>One hand on the phone, the other on the bar. Everything is built around logging fast and finding your numbers later.</p></div>
+<div class="items">
+<div class="item"><h3>Log a set in a few taps</h3><p>Plus and minus buttons beside weight and reps, a tick for every finished set, and a prompt to move on to your next exercise. Group exercises into supersets, copy a past workout, or start from one of your saved routines.</p></div>
+<div class="item"><h3>Any kind of exercise</h3><p>Weight and reps, distance, time, or a mix of them. Bodyweight moves, running and holds each get the fields they need. Add your own exercises and sort them into your own categories.</p></div>
+<div class="item"><h3>See your progress</h3><p>Exercise history, personal records and graphs for every exercise, and a calendar of the days you trained. A rest timer is built in.</p></div>
+<div class="item"><h3>See what you train</h3><p>A body map lights up the muscles you worked. Brighter means more effort compared with your own best set, so a light day and a heavy day look different.</p></div>
+<div class="item"><h3>Track your body</h3><p>Body weight, height and BMI with a chart, plus measurements of your own, such as waist or arm, each with its own history.</p></div>
+</div></div></section>
+
+<section class="block" id="data"><div class="wrap"><h2>Your data stays yours</h2>
+<p style="margin-top:14px;color:var(--muted)">Everything you log is stored on your phone, in the app's private storage. There is no FitJot server and no account.</p>
+<div class="paths"><div class="node"><h3>Your phone</h3><p>Workouts, routines, body data and settings. Works fully offline.</p></div>
+<div class="arrow">only if you turn it on</div>
+<div class="node opt"><h3>Your Google Drive</h3><p>One backup file in a hidden app folder that only FitJot can use. Sent straight from your phone to Google.</p></div></div>
+<div class="facts"><div><h3>No ads, no tracking</h3><p>No analytics, no advertising, no crash-reporting services.</p></div>
+<div><h3>Backups you control</h3><p>Save a compact backup file whenever you like, and restore it on a new phone. Years of history fit in a small file.</p></div>
+<div><h3>Read the details</h3><p>The <a href="privacy.html">privacy policy</a> explains exactly what is stored, where, and how to remove it.</p></div></div></div></section>
+
+<section class="block"><div class="wrap split"><div><h2>Simple to live with</h2></div>
+<div class="items"><div class="item"><h3>Three languages</h3><p>English, French and Russian, chosen in the app's settings.</p></div>
+<div class="item"><h3>Your units</h3><p>Kilograms or pounds, kilometres or miles. Switching units never changes what you saved.</p></div>
+<div class="item"><h3>Light and dark</h3><p>Follows your phone, or pick one yourself. Large system fonts and small screens are supported.</p></div></div></div></section>
+</main>
+<footer class="site"><div class="wrap"><div><a class="brand" href="index.html"><img src="logo.png" alt="" width="36" height="36">FitJot</a><p>A workout notebook for Android that keeps your data on your phone.</p></div>
+<ul><li><a href="privacy.html">Privacy policy</a></li><li><a href="mailto:fitjot.app@gmail.com">fitjot.app@gmail.com</a></li></ul></div></footer></body></html>
